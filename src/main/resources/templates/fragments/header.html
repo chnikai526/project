@@ -1,0 +1,14 @@
+<!DOCTYPE html><html xmlns:th="http://www.thymeleaf.org"><body>
+<nav th:fragment="navbar" class="navbar navbar-expand-lg navbar-dark topnav sticky-top" aria-label="Main navigation">
+ <div class="container"><a class="navbar-brand d-flex align-items-center gap-2 fw-bold" th:href="@{/}"><span class="logo-square">S</span> STOCKFLOW <span class="brand-small">/ INVENTORY</span></a>
+ <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+ <div class="collapse navbar-collapse" id="siteNav"><ul class="navbar-nav ms-auto me-3 gap-lg-2">
+  <li class="nav-item"><a class="nav-link" th:classappend="${activePage == 'home'} ? ' active' : ''" th:href="@{/}">Dashboard</a></li>
+  <li class="nav-item"><a class="nav-link" th:classappend="${activePage == 'products'} ? ' active' : ''" th:href="@{/products}">Products</a></li>
+  <li class="nav-item"><a class="nav-link" th:classappend="${activePage == 'warehouses'} ? ' active' : ''" th:href="@{/warehouses}">Warehouses</a></li>
+  <li class="nav-item"><a class="nav-link" th:classappend="${activePage == 'about'} ? ' active' : ''" th:href="@{/about}">About</a></li>
+ </ul><a class="btn btn-light btn-sm fw-semibold rounded-pill px-3" th:href="@{/products/new}">+ Add Product</a></div></div>
+</nav>
+<footer th:fragment="footer" class="site-footer"><div class="container d-flex flex-wrap gap-2 justify-content-between align-items-center"><span>© StockFlow · CPAN-228 · CodeCrafters</span><span>Warehouse & E-Commerce Inventory Management</span></div></footer>
+<div th:fragment="scripts"><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script></div>
+</body></html>
