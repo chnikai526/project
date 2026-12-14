@@ -1,0 +1,12 @@
+/target/
+/data/
+*.log
+.idea/
+.vscode/
+.DS_Store
+
+# Local database and credentials
+data/
+.env
+*.mv.db
+*.trace.db
